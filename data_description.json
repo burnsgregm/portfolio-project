@@ -1,0 +1,28 @@
+{
+    "dataset_info": {
+        "description": "Dataset containing Primary Education Enrollment and GDP per Capita for Ecuador (ECU) from 2001 to 2020.",
+        "source": "United Nations Education Data and World Bank WDI (GDP Data)"
+    },
+    "attributes": [
+        {
+            "column_name": "Country Code",
+            "data_type": "String (Object)",
+            "meaning": "The ISO 3-digit alphabetic code representing the country (e.g., ECU for Ecuador)."
+        },
+        {
+            "column_name": "Year",
+            "data_type": "Numeric (Float)",
+            "meaning": "The calendar year of the observation."
+        },
+        {
+            "column_name": "Enrollment",
+            "data_type": "Numeric (Float)",
+            "meaning": "Total number of pupils enrolled in primary education (Indicator: SE.PRM.ENRL)."
+        },
+        {
+            "column_name": "GDP_Per_Capita",
+            "data_type": "Numeric (Float)",
+            "meaning": "Gross Domestic Product per capita in current US dollars (Indicator: NY.GDP.PCAP.CD)."
+        }
+    ]
+}
